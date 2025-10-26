@@ -1,319 +1,293 @@
 {
-  "data": {
-    "matricula": "12-HV-29",
-
-    "marca": "FORD",
-
-    "modelo": null,
-
-    "categoria": null,
-
-    "cilindrada": null,
-
-    "cor_Veiculo": null,
-
-    "tipo_Veiculo": null,
-
-    "id_Veiculo": 66071,
-
-    "estado_Matricula": null,
-
-    "ent_Id": null,
-
-    "id_Ficha": null,
-
-    "dadosRegistros": [
-      {
-        "entrada_Ficha": "12-HV-29",
-
-        "tipo": "REGISTO",
-
-        "numero": "2025/1089",
-
-        "data_Hora": "2025-10-08T17:58:12",
-
-        "codigo_Ato": "CV",
-
-        "designacao_Ato": "Compra e Venda de Veículo",
-
-        "qualificacao": "DEFINITIVO",
-
-        "onus_Encargo": "",
-
-        "estado": "PENDENTE",
-
-        "servico": "IRN",
-
-        "utilizador": "",
-
-        "header": "Registo CV - 12-HV-29",
-
-        "ficha_Id": 266819,
-
-        "id_Registo": 266815,
-
-        "dadosInterveniente": {
-          "nome": "SIMAO Andre",
-
-          "nif_Nipc": "",
-
-          "quota_Parte": "1",
-
-          "morada_Id": "",
-
-          "id_Registo_Interveniente": 70032,
-
-          "reg_Id": 266815,
-
-          "tipo_Sujeito_Desig": "",
-
-          "dadosMorada": {
-            "id_Morada": 0,
-
-            "tipo_Arteria": "",
-
-            "designacao_Arteria": "",
-
-            "tipo_Edificio": "",
-
-            "numero_Porta": "",
-
-            "andar": "",
-
-            "lado": "",
-
-            "lugar": "",
-
-            "localidade": "",
-
-            "codigo_Postal4": "",
-
-            "codigo_Postal3": "",
-
-            "localidade_Postal": ""
-          }
-        }
-      },
-
-      {
-        "entrada_Ficha": "12-HV-29",
-
-        "tipo": "REGISTO",
-
-        "numero": "2025/1089",
-
-        "data_Hora": "2025-10-08T17:58:12",
-
-        "codigo_Ato": "CV",
-
-        "designacao_Ato": "Compra e Venda de Veículo",
-
-        "qualificacao": "DEFINITIVO",
-
-        "onus_Encargo": "",
-
-        "estado": "PENDENTE",
-
-        "servico": "IRN",
-
-        "utilizador": "",
-
-        "header": "Registo CV - 12-HV-29",
-
-        "ficha_Id": 266819,
-
-        "id_Registo": 266815,
-
-        "dadosInterveniente": {
-          "nome": "norberto vendedor",
-
-          "nif_Nipc": "",
-
-          "quota_Parte": "1",
-
-          "morada_Id": "",
-
-          "id_Registo_Interveniente": 70033,
-
-          "reg_Id": 266815,
-
-          "tipo_Sujeito_Desig": "",
-
-          "dadosMorada": {
-            "id_Morada": 0,
-
-            "tipo_Arteria": "",
-
-            "designacao_Arteria": "",
-
-            "tipo_Edificio": "",
-
-            "numero_Porta": "",
-
-            "andar": "",
-
-            "lado": "",
-
-            "lugar": "",
-
-            "localidade": "",
-
-            "codigo_Postal4": "",
-
-            "codigo_Postal3": "",
-
-            "localidade_Postal": ""
-          }
-        }
-      },
-
-      {
-        "entrada_Ficha": "12-HV-29",
-
-        "tipo": "REGISTO",
-
-        "numero": "2025/6054",
-
-        "data_Hora": "2025-10-08T17:37:51",
-
-        "codigo_Ato": "CV",
-
-        "designacao_Ato": "Compra e Venda de Veículo",
-
-        "qualificacao": "DEFINITIVO",
-
-        "onus_Encargo": "",
-
-        "estado": "PENDENTE",
-
-        "servico": "IRN",
-
-        "utilizador": "",
-
-        "header": "Registo CV - 12-HV-29",
-
-        "ficha_Id": 266818,
-
-        "id_Registo": 266814,
-
-        "dadosInterveniente": {
-          "nome": "norberto comprador",
-
-          "nif_Nipc": "",
-
-          "quota_Parte": "1",
-
-          "morada_Id": "",
-
-          "id_Registo_Interveniente": 70030,
-
-          "reg_Id": 266814,
-
-          "tipo_Sujeito_Desig": "",
-
-          "dadosMorada": {
-            "id_Morada": 0,
-
-            "tipo_Arteria": "",
-
-            "designacao_Arteria": "",
-
-            "tipo_Edificio": "",
-
-            "numero_Porta": "",
-
-            "andar": "",
-
-            "lado": "",
-
-            "lugar": "",
-
-            "localidade": "",
-
-            "codigo_Postal4": "",
-
-            "codigo_Postal3": "",
-
-            "localidade_Postal": ""
-          }
-        }
-      },
-
-      {
-        "entrada_Ficha": "12-HV-29",
-
-        "tipo": "REGISTO",
-
-        "numero": "2025/6054",
-
-        "data_Hora": "2025-10-08T17:37:51",
-
-        "codigo_Ato": "CV",
-
-        "designacao_Ato": "Compra e Venda de Veículo",
-
-        "qualificacao": "DEFINITIVO",
-
-        "onus_Encargo": "",
-
-        "estado": "PENDENTE",
-
-        "servico": "IRN",
-
-        "utilizador": "",
-
-        "header": "Registo CV - 12-HV-29",
-
-        "ficha_Id": 266818,
-
-        "id_Registo": 266814,
-
-        "dadosInterveniente": {
-          "nome": "norberto vendedor",
-
-          "nif_Nipc": "",
-
-          "quota_Parte": "1",
-
-          "morada_Id": "",
-
-          "id_Registo_Interveniente": 70031,
-
-          "reg_Id": 266814,
-
-          "tipo_Sujeito_Desig": "",
-
-          "dadosMorada": {
-            "id_Morada": 0,
-
-            "tipo_Arteria": "",
-
-            "designacao_Arteria": "",
-
-            "tipo_Edificio": "",
-
-            "numero_Porta": "",
-
-            "andar": "",
-
-            "lado": "",
-
-            "lugar": "",
-
-            "localidade": "",
-
-            "codigo_Postal4": "",
-
-            "codigo_Postal3": "",
-
-            "localidade_Postal": ""
-          }
-        }
-      }
-    ]
-  },
-
-  "success": true,
-
-  "errors": null
+    "data": {
+        "matricula": "09-EJ-80",
+        "marca": "IVECO",
+        "modelo": "ML100E18 F E4",
+        "categoria": "PESADO",
+        "cilindrada": "03920",
+        "cor_Veiculo": "BRANCO",
+        "tipo_Veiculo": "ESPECIAL P/ ANIMAIS",
+        "id_Veiculo": 29553,
+        "estado_Matricula": "A",
+        "ent_Id": null,
+        "id_Ficha": null,
+        "dadosRegistros": [
+            {
+                "entrada_Ficha": "AN",
+                "tipo": "AP",
+                "numero": "50001",
+                "data_Hora": "2020-06-29T09:33:44",
+                "codigo_Ato": "RGIPR",
+                "designacao_Ato": "Registo Inicial de Propriedade",
+                "qualificacao": "RC",
+                "onus_Encargo": "N",
+                "estado": "CC",
+                "servico": "CONSERVATÓRIA REGISTO AUTOMÓVEL LISBOA",
+                "utilizador": "Carlos Alberto Correia Peres",
+                "header": "AN - AP - 50001 / 29-06-2020 09:33:44 UTC - Registo Inicial de Propriedade - Recusado",
+                "ficha_Id": 27828,
+                "id_Registo": 263570,
+                "dadosInterveniente": {
+                    "nome": "",
+                    "nif_Nipc": "",
+                    "quota_Parte": "",
+                    "morada_Id": "",
+                    "id_Registo_Interveniente": 0,
+                    "reg_Id": 0,
+                    "tipo_Sujeito_Desig": "",
+                    "dadosMorada": {
+                        "id_Morada": 0,
+                        "tipo_Arteria": "",
+                        "designacao_Arteria": "",
+                        "tipo_Edificio": "",
+                        "numero_Porta": "",
+                        "andar": "",
+                        "lado": "",
+                        "lugar": "",
+                        "localidade": "",
+                        "codigo_Postal4": "",
+                        "codigo_Postal3": "",
+                        "localidade_Postal": ""
+                    }
+                }
+            },
+            {
+                "entrada_Ficha": "AN",
+                "tipo": "AP",
+                "numero": "50011",
+                "data_Hora": "2020-09-30T10:53:03",
+                "codigo_Ato": "PENH",
+                "designacao_Ato": "Penhora",
+                "qualificacao": "RC",
+                "onus_Encargo": "E",
+                "estado": "VG",
+                "servico": "CONSERVATÓRIA REGISTO PREDIAL COMERCIAL E AUTOMÓVEIS ÉVORA",
+                "utilizador": "Utilizador de Formacao 32",
+                "header": "AN - AP - 50011 / 30-09-2020 10:53:03 UTC - Penhora - Recusado",
+                "ficha_Id": 27828,
+                "id_Registo": 264172,
+                "dadosInterveniente": {
+                    "nome": "",
+                    "nif_Nipc": "",
+                    "quota_Parte": "",
+                    "morada_Id": "",
+                    "id_Registo_Interveniente": 0,
+                    "reg_Id": 0,
+                    "tipo_Sujeito_Desig": "",
+                    "dadosMorada": {
+                        "id_Morada": 0,
+                        "tipo_Arteria": "",
+                        "designacao_Arteria": "",
+                        "tipo_Edificio": "",
+                        "numero_Porta": "",
+                        "andar": "",
+                        "lado": "",
+                        "lugar": "",
+                        "localidade": "",
+                        "codigo_Postal4": "",
+                        "codigo_Postal3": "",
+                        "localidade_Postal": ""
+                    }
+                }
+            },
+            {
+                "entrada_Ficha": "INS",
+                "tipo": "AP",
+                "numero": "50009",
+                "data_Hora": "2020-10-01T10:21:30",
+                "codigo_Ato": "AQS",
+                "designacao_Ato": "Aquisição",
+                "qualificacao": "DF",
+                "onus_Encargo": "N",
+                "estado": "VG",
+                "servico": "CONSERVATÓRIA REGISTO PREDIAL COMERCIAL E AUTOMÓVEIS ÉVORA",
+                "utilizador": "Utilizador de Formacao 32",
+                "header": "INS - AP - 50009 / 01-10-2020 10:21:30 UTC - Aquisição",
+                "ficha_Id": 27828,
+                "id_Registo": 264210,
+                "dadosInterveniente": {
+                    "nome": "",
+                    "nif_Nipc": "",
+                    "quota_Parte": "",
+                    "morada_Id": "",
+                    "id_Registo_Interveniente": 0,
+                    "reg_Id": 0,
+                    "tipo_Sujeito_Desig": "",
+                    "dadosMorada": {
+                        "id_Morada": 0,
+                        "tipo_Arteria": "",
+                        "designacao_Arteria": "",
+                        "tipo_Edificio": "",
+                        "numero_Porta": "",
+                        "andar": "",
+                        "lado": "",
+                        "lugar": "",
+                        "localidade": "",
+                        "codigo_Postal4": "",
+                        "codigo_Postal3": "",
+                        "localidade_Postal": ""
+                    }
+                }
+            },
+            {
+                "entrada_Ficha": "INS",
+                "tipo": "AP",
+                "numero": "50010",
+                "data_Hora": "2020-10-01T10:21:30",
+                "codigo_Ato": "LOCF",
+                "designacao_Ato": "Locação Financeira",
+                "qualificacao": "DF",
+                "onus_Encargo": "E",
+                "estado": "VG",
+                "servico": "CONSERVATÓRIA REGISTO PREDIAL COMERCIAL E AUTOMÓVEIS ÉVORA",
+                "utilizador": "Utilizador de Formacao 32",
+                "header": "INS - AP - 50010 / 01-10-2020 10:21:30 UTC - Locação Financeira",
+                "ficha_Id": 27828,
+                "id_Registo": 264211,
+                "dadosInterveniente": {
+                    "nome": "",
+                    "nif_Nipc": "",
+                    "quota_Parte": "",
+                    "morada_Id": "",
+                    "id_Registo_Interveniente": 0,
+                    "reg_Id": 0,
+                    "tipo_Sujeito_Desig": "",
+                    "dadosMorada": {
+                        "id_Morada": 0,
+                        "tipo_Arteria": "",
+                        "designacao_Arteria": "",
+                        "tipo_Edificio": "",
+                        "numero_Porta": "",
+                        "andar": "",
+                        "lado": "",
+                        "lugar": "",
+                        "localidade": "",
+                        "codigo_Postal4": "",
+                        "codigo_Postal3": "",
+                        "localidade_Postal": ""
+                    }
+                }
+            },
+            {
+                "entrada_Ficha": "AN",
+                "tipo": "AP",
+                "numero": "50009",
+                "data_Hora": "2020-09-29T12:40:13",
+                "codigo_Ato": "AQS",
+                "designacao_Ato": "Aquisição",
+                "qualificacao": "DES",
+                "onus_Encargo": "N",
+                "estado": "DS",
+                "servico": "CONSERVATÓRIA REGISTO PREDIAL COMERCIAL E AUTOMÓVEIS ÉVORA",
+                "utilizador": "",
+                "header": "AN - AP - 50009 / 29-09-2020 12:40:13 UTC - Aquisição - Desistido",
+                "ficha_Id": 27828,
+                "id_Registo": 264150,
+                "dadosInterveniente": {
+                    "nome": "",
+                    "nif_Nipc": "",
+                    "quota_Parte": "",
+                    "morada_Id": "",
+                    "id_Registo_Interveniente": 0,
+                    "reg_Id": 0,
+                    "tipo_Sujeito_Desig": "",
+                    "dadosMorada": {
+                        "id_Morada": 0,
+                        "tipo_Arteria": "",
+                        "designacao_Arteria": "",
+                        "tipo_Edificio": "",
+                        "numero_Porta": "",
+                        "andar": "",
+                        "lado": "",
+                        "lugar": "",
+                        "localidade": "",
+                        "codigo_Postal4": "",
+                        "codigo_Postal3": "",
+                        "localidade_Postal": ""
+                    }
+                }
+            },
+            {
+                "entrada_Ficha": "AN",
+                "tipo": "AP",
+                "numero": "50010",
+                "data_Hora": "2020-09-29T12:40:13",
+                "codigo_Ato": "CANC",
+                "designacao_Ato": "Cancelamento",
+                "qualificacao": "DES",
+                "onus_Encargo": "N",
+                "estado": "DS",
+                "servico": "CONSERVATÓRIA REGISTO PREDIAL COMERCIAL E AUTOMÓVEIS ÉVORA",
+                "utilizador": "",
+                "header": "AN - AP - 50010 / 29-09-2020 12:40:13 UTC - Cancelamento - Desistido",
+                "ficha_Id": 27828,
+                "id_Registo": 264151,
+                "dadosInterveniente": {
+                    "nome": "",
+                    "nif_Nipc": "",
+                    "quota_Parte": "",
+                    "morada_Id": "",
+                    "id_Registo_Interveniente": 0,
+                    "reg_Id": 0,
+                    "tipo_Sujeito_Desig": "",
+                    "dadosMorada": {
+                        "id_Morada": 0,
+                        "tipo_Arteria": "",
+                        "designacao_Arteria": "",
+                        "tipo_Edificio": "",
+                        "numero_Porta": "",
+                        "andar": "",
+                        "lado": "",
+                        "lugar": "",
+                        "localidade": "",
+                        "codigo_Postal4": "",
+                        "codigo_Postal3": "",
+                        "localidade_Postal": ""
+                    }
+                }
+            },
+            {
+                "entrada_Ficha": "AV",
+                "tipo": "OF",
+                "numero": "",
+                "data_Hora": "2020-09-30T11:32:31",
+                "codigo_Ato": "REPREG",
+                "designacao_Ato": "Reposição de Registo",
+                "qualificacao": "DF",
+                "onus_Encargo": "E",
+                "estado": "VG",
+                "servico": "CONSERVATÓRIA REGISTO PREDIAL COMERCIAL E AUTOMÓVEIS ÉVORA",
+                "utilizador": "Utilizador de Formacao 32",
+                "header": "AV - OF - 30-09-2020 11:32:31 UTC - Reposição de Registo",
+                "ficha_Id": 27828,
+                "id_Registo": 264189,
+                "dadosInterveniente": {
+                    "nome": "",
+                    "nif_Nipc": "",
+                    "quota_Parte": "",
+                    "morada_Id": "",
+                    "id_Registo_Interveniente": 0,
+                    "reg_Id": 0,
+                    "tipo_Sujeito_Desig": "",
+                    "dadosMorada": {
+                        "id_Morada": 0,
+                        "tipo_Arteria": "",
+                        "designacao_Arteria": "",
+                        "tipo_Edificio": "",
+                        "numero_Porta": "",
+                        "andar": "",
+                        "lado": "",
+                        "lugar": "",
+                        "localidade": "",
+                        "codigo_Postal4": "",
+                        "codigo_Postal3": "",
+                        "localidade_Postal": ""
+                    }
+                }
+            }
+        ]
+    },
+    "success": true,
+    "errors": null
 }
+ 
