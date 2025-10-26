@@ -1,0 +1,319 @@
+{
+  "data": {
+    "matricula": "12-HV-29",
+
+    "marca": "FORD",
+
+    "modelo": null,
+
+    "categoria": null,
+
+    "cilindrada": null,
+
+    "cor_Veiculo": null,
+
+    "tipo_Veiculo": null,
+
+    "id_Veiculo": 66071,
+
+    "estado_Matricula": null,
+
+    "ent_Id": null,
+
+    "id_Ficha": null,
+
+    "dadosRegistros": [
+      {
+        "entrada_Ficha": "12-HV-29",
+
+        "tipo": "REGISTO",
+
+        "numero": "2025/1089",
+
+        "data_Hora": "2025-10-08T17:58:12",
+
+        "codigo_Ato": "CV",
+
+        "designacao_Ato": "Compra e Venda de Veículo",
+
+        "qualificacao": "DEFINITIVO",
+
+        "onus_Encargo": "",
+
+        "estado": "PENDENTE",
+
+        "servico": "IRN",
+
+        "utilizador": "",
+
+        "header": "Registo CV - 12-HV-29",
+
+        "ficha_Id": 266819,
+
+        "id_Registo": 266815,
+
+        "dadosInterveniente": {
+          "nome": "SIMAO Andre",
+
+          "nif_Nipc": "",
+
+          "quota_Parte": "1",
+
+          "morada_Id": "",
+
+          "id_Registo_Interveniente": 70032,
+
+          "reg_Id": 266815,
+
+          "tipo_Sujeito_Desig": "",
+
+          "dadosMorada": {
+            "id_Morada": 0,
+
+            "tipo_Arteria": "",
+
+            "designacao_Arteria": "",
+
+            "tipo_Edificio": "",
+
+            "numero_Porta": "",
+
+            "andar": "",
+
+            "lado": "",
+
+            "lugar": "",
+
+            "localidade": "",
+
+            "codigo_Postal4": "",
+
+            "codigo_Postal3": "",
+
+            "localidade_Postal": ""
+          }
+        }
+      },
+
+      {
+        "entrada_Ficha": "12-HV-29",
+
+        "tipo": "REGISTO",
+
+        "numero": "2025/1089",
+
+        "data_Hora": "2025-10-08T17:58:12",
+
+        "codigo_Ato": "CV",
+
+        "designacao_Ato": "Compra e Venda de Veículo",
+
+        "qualificacao": "DEFINITIVO",
+
+        "onus_Encargo": "",
+
+        "estado": "PENDENTE",
+
+        "servico": "IRN",
+
+        "utilizador": "",
+
+        "header": "Registo CV - 12-HV-29",
+
+        "ficha_Id": 266819,
+
+        "id_Registo": 266815,
+
+        "dadosInterveniente": {
+          "nome": "norberto vendedor",
+
+          "nif_Nipc": "",
+
+          "quota_Parte": "1",
+
+          "morada_Id": "",
+
+          "id_Registo_Interveniente": 70033,
+
+          "reg_Id": 266815,
+
+          "tipo_Sujeito_Desig": "",
+
+          "dadosMorada": {
+            "id_Morada": 0,
+
+            "tipo_Arteria": "",
+
+            "designacao_Arteria": "",
+
+            "tipo_Edificio": "",
+
+            "numero_Porta": "",
+
+            "andar": "",
+
+            "lado": "",
+
+            "lugar": "",
+
+            "localidade": "",
+
+            "codigo_Postal4": "",
+
+            "codigo_Postal3": "",
+
+            "localidade_Postal": ""
+          }
+        }
+      },
+
+      {
+        "entrada_Ficha": "12-HV-29",
+
+        "tipo": "REGISTO",
+
+        "numero": "2025/6054",
+
+        "data_Hora": "2025-10-08T17:37:51",
+
+        "codigo_Ato": "CV",
+
+        "designacao_Ato": "Compra e Venda de Veículo",
+
+        "qualificacao": "DEFINITIVO",
+
+        "onus_Encargo": "",
+
+        "estado": "PENDENTE",
+
+        "servico": "IRN",
+
+        "utilizador": "",
+
+        "header": "Registo CV - 12-HV-29",
+
+        "ficha_Id": 266818,
+
+        "id_Registo": 266814,
+
+        "dadosInterveniente": {
+          "nome": "norberto comprador",
+
+          "nif_Nipc": "",
+
+          "quota_Parte": "1",
+
+          "morada_Id": "",
+
+          "id_Registo_Interveniente": 70030,
+
+          "reg_Id": 266814,
+
+          "tipo_Sujeito_Desig": "",
+
+          "dadosMorada": {
+            "id_Morada": 0,
+
+            "tipo_Arteria": "",
+
+            "designacao_Arteria": "",
+
+            "tipo_Edificio": "",
+
+            "numero_Porta": "",
+
+            "andar": "",
+
+            "lado": "",
+
+            "lugar": "",
+
+            "localidade": "",
+
+            "codigo_Postal4": "",
+
+            "codigo_Postal3": "",
+
+            "localidade_Postal": ""
+          }
+        }
+      },
+
+      {
+        "entrada_Ficha": "12-HV-29",
+
+        "tipo": "REGISTO",
+
+        "numero": "2025/6054",
+
+        "data_Hora": "2025-10-08T17:37:51",
+
+        "codigo_Ato": "CV",
+
+        "designacao_Ato": "Compra e Venda de Veículo",
+
+        "qualificacao": "DEFINITIVO",
+
+        "onus_Encargo": "",
+
+        "estado": "PENDENTE",
+
+        "servico": "IRN",
+
+        "utilizador": "",
+
+        "header": "Registo CV - 12-HV-29",
+
+        "ficha_Id": 266818,
+
+        "id_Registo": 266814,
+
+        "dadosInterveniente": {
+          "nome": "norberto vendedor",
+
+          "nif_Nipc": "",
+
+          "quota_Parte": "1",
+
+          "morada_Id": "",
+
+          "id_Registo_Interveniente": 70031,
+
+          "reg_Id": 266814,
+
+          "tipo_Sujeito_Desig": "",
+
+          "dadosMorada": {
+            "id_Morada": 0,
+
+            "tipo_Arteria": "",
+
+            "designacao_Arteria": "",
+
+            "tipo_Edificio": "",
+
+            "numero_Porta": "",
+
+            "andar": "",
+
+            "lado": "",
+
+            "lugar": "",
+
+            "localidade": "",
+
+            "codigo_Postal4": "",
+
+            "codigo_Postal3": "",
+
+            "localidade_Postal": ""
+          }
+        }
+      }
+    ]
+  },
+
+  "success": true,
+
+  "errors": null
+}
